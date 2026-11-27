@@ -96,7 +96,6 @@
 | **[MagnusPS5](https://github.com/hernan0078/MagnusPS5)** | PS5 emulator for iPhone &amp; iPad | C++ | ![Stars](https://img.shields.io/github/stars/hernan0078/MagnusPS5?style=flat-square&label=&color=00e599) |
 | **[Madeira-IPA](https://github.com/hernan0078/Madeira-IPA)** | Public download mirror for the Madeira iOS IPA | iOS | ![Stars](https://img.shields.io/github/stars/hernan0078/Madeira-IPA?style=flat-square&label=&color=00e599) |
 | **[voxeltrail-ios](https://github.com/hernan0078/voxeltrail-ios)** | Native iOS build of the Gen 1 recomp engine with optional 3D voxel rendering | iOS / C | ![Stars](https://img.shields.io/github/stars/hernan0078/voxeltrail-ios?style=flat-square&label=&color=00e599) |
-| **[esmandau-downloads](https://github.com/hernan0078/esmandau-downloads)** | Public signed app downloads for Esmandau installation catalogs | iOS | ![Stars](https://img.shields.io/github/stars/hernan0078/esmandau-downloads?style=flat-square&label=&color=00e599) |
 | **[planbook-mcp](https://github.com/hernan0078/planbook-mcp)** | Token-efficient MCP server for one-call Planbook lesson creation, formatting, and verification | TypeScript | ![Stars](https://img.shields.io/github/stars/hernan0078/planbook-mcp?style=flat-square&label=&color=00e599) |
 | **[gbromdiff](https://github.com/hernan0078/gbromdiff)** | Bank-by-bank Game Boy ROM diffing tool built for bringing localized Gen 1 releases into a disassembly | Python | ![Stars](https://img.shields.io/github/stars/hernan0078/gbromdiff?style=flat-square&label=&color=00e599) |
 
