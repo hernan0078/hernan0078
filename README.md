@@ -27,7 +27,7 @@
         <img src="assets/fleetfold.webp" width="360" alt="FleetFold — Naval Strategy for iPhone Duo & iPad">
       </a><br>
       <strong><a href="https://apps.apple.com/us/app/fleetfold/id6817450309">FleetFold</a></strong><br>
-      <sub>Tabletop naval strategy built across the fold — Pass &amp; Play, solo, and Game Center · <a href="https://www.youtube.com/shorts/d1N-V5Y80ts">Featured by WSJ</a></sub>
+      <sub>Tabletop naval strategy built across the fold — Pass &amp; Play, solo, and Game Center · <a href="https://www.youtube.com/shorts/d1N-V5Y80ts">Featured by Joanna Stern</a></sub>
     </td>
     <td width="50%" valign="top" align="center">
       <a href="https://apps.apple.com/us/app/dexfold/id6820194843">
@@ -113,7 +113,7 @@
 
 ### Press & recognition
 
-- **The Wall Street Journal — [Joanna Stern](https://www.youtube.com/shorts/d1N-V5Y80ts)** — featured **FleetFold** in *"8 Wild iPhone Duo Apps You Have to See"*
+- **[Joanna Stern](https://www.youtube.com/shorts/d1N-V5Y80ts)** (*New Things* / NBC News) — featured **FleetFold** in *"8 Wild iPhone Duo Apps You Have to See"*
 - **YouTube coverage:** **[Nikias Molina](https://youtu.be/G6eddsE1PKg?t=253)** — featured **DexFold** in *"I Tested the Best iPhone Duo Apps"* (at 4:13)
 - **Tech press &amp; directories:** **[iThinkDiff](https://www.ithinkdiff.com/dexfold-iphone-duo-pokedex-app/)** (DexFold feature), **[UnfoldedApps](https://unfoldedapps.com/app/dexfold)**, **[Indie App Catalog](https://indieappcatalog.com/app/4900)**
 - **YouTube Creator Award:** Silver Play Button for **[ESMANDAU](https://www.youtube.com/@ESMANDAU)** — **100K+ subscribers**, 10+ years online, and **2,300+ Apple &amp; consumer tech videos**
